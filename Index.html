@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>School Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>My School</h1>
+
+      <ul id="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="menu-btn">☰</button>
+    </nav>
+
+    <div class="hero">
+      <h2>Welcome To Our School</h2>
+      <p>Best Education For Your Future</p>
+      <button onclick="showMessage()">Apply Now</button>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      Our school provides quality education and helps students
+      achieve their dreams with modern learning methods.
+    </p>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" class="section">
+    <h2>Our Courses</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Computer Science</h3>
+        <p>Learn programming and technology.</p>
+      </div>
+
+      <div class="card">
+        <h3>Business</h3>
+        <p>Study management and entrepreneurship.</p>
+      </div>
+
+      <div class="card">
+        <h3>English</h3>
+        <p>Improve communication and language skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 My School. All Rights Reserved.</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
